@@ -1,2 +1,3 @@
 # efojojo-ventures-portfolio
-Am a beginner 
+A beginner 
+learning to code
